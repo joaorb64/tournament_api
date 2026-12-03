@@ -9133,12 +9133,21 @@
         "slug": "tournament/fireside-open-2026/event/melee-doubles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 1,
+        "numEntrants": 3,
         "videogame": {
             "id": 1
         },
         "startAt": 1796493600,
-        "phaseGroups": [],
+        "phaseGroups": [
+            {
+                "id": 3496036,
+                "phase": {
+                    "id": 2428115,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
         "tournament": "Fireside Open 2026",
         "tournament_id": 964137,
         "city": "Piscataway",
@@ -9181,7 +9190,7 @@
         "slug": "tournament/fireside-open-2026/event/melee-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 37,
+        "numEntrants": 44,
         "videogame": {
             "id": 1
         },
@@ -18747,8 +18756,8 @@
         "name": "Melee singles",
         "slug": "tournament/2-years-of-creature-club-25/event/melee-singles",
         "isOnline": false,
-        "state": "CREATED",
-        "numEntrants": 1,
+        "state": "ACTIVE",
+        "numEntrants": 29,
         "videogame": {
             "id": 1
         },
@@ -18795,35 +18804,7 @@
                 },
                 "progressionsOut": null
             }
-        ],
-        "tournament": "(2 years of) Creature Club 25",
-        "tournament_id": 977095,
-        "city": "Brunswick East",
-        "url": "https://smash.gg/tournament/2-years-of-creature-club-25/event/melee-singles",
-        "streams": null,
-        "timezone": "Australia/Melbourne",
-        "tournament_startAt": 1796284800,
-        "tournament_endAt": 1796299200,
-        "tournament_registrationClosesAt": 1796907540,
-        "images": [
-            {
-                "id": "10066151",
-                "url": "https://images.start.gg/images/tournament/977095/image-3f602099999017ebfb4a4cf00f0826c2-optimized.png",
-                "type": "profile"
-            },
-            {
-                "id": "10066152",
-                "url": "https://images.start.gg/images/tournament/977095/image-6d2d750b737b58ab2ad9ac2bbb1edb6d-optimized.jpg",
-                "type": "banner"
-            }
-        ],
-        "tournament_multievent": true,
-        "tournament_venueName": null,
-        "tournament_venueAddress": "140 Lygon St, Brunswick East VIC 3057, Australia",
-        "tournament_addrState": "VIC",
-        "country_code": "AU",
-        "lat": -37.7738377,
-        "lng": 144.9715201
+        ]
     },
     "1760553": {
         "id": 1760553,
@@ -40836,5 +40817,62 @@
         "country_code": "SE",
         "lat": 58.3978364,
         "lng": 15.5760072
+    },
+    "1768138": {
+        "id": 1768138,
+        "name": "Melee Singles 1v1 (Wii)",
+        "slug": "tournament/350-free-for-all-128/event/melee-singles-1v1-wii",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1
+        },
+        "startAt": 1796432400,
+        "phaseGroups": [
+            {
+                "id": 3553419,
+                "phase": {
+                    "id": 2472816,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "350 Free For All - #128",
+        "tournament_id": 980725,
+        "city": "Auckland",
+        "url": "https://smash.gg/tournament/350-free-for-all-128/event/melee-singles-1v1-wii",
+        "streams": [
+            {
+                "streamName": "nzsmash"
+            },
+            {
+                "streamName": "nzsmash2"
+            }
+        ],
+        "timezone": "Pacific/Auckland",
+        "tournament_startAt": 1796421600,
+        "tournament_endAt": 1796446800,
+        "tournament_registrationClosesAt": 1796446800,
+        "images": [
+            {
+                "id": "10098150",
+                "url": "https://images.start.gg/images/tournament/980725/image-763177cfe522932d7b7357755a6bd915-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10098151",
+                "url": "https://images.start.gg/images/tournament/980725/image-04205e6c5969312d4457fa226cbb95f2-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "350 Queen Street, Auckland CBD, Auckland 1010, New Zealand",
+        "tournament_addrState": "Auckland",
+        "country_code": "NZ",
+        "lat": -36.852001,
+        "lng": 174.7643757
     }
 }
