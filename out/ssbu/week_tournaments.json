@@ -13432,39 +13432,6 @@
                 ]
             },
             {
-                "id": 3362928,
-                "phase": {
-                    "id": 2325427,
-                    "name": "Gauntlet"
-                },
-                "progressionsOut": [
-                    {
-                        "id": 14786480
-                    },
-                    {
-                        "id": 14786481
-                    },
-                    {
-                        "id": 14786482
-                    },
-                    {
-                        "id": 14786483
-                    },
-                    {
-                        "id": 14786484
-                    },
-                    {
-                        "id": 14786485
-                    },
-                    {
-                        "id": 14786486
-                    },
-                    {
-                        "id": 14786487
-                    }
-                ]
-            },
-            {
                 "id": 3362929,
                 "phase": {
                     "id": 2325428,
@@ -13545,7 +13512,7 @@
         "name": "Ultimate Singles",
         "slug": "tournament/massachusetts-battle-of-top-academics-7/event/ultimate-singles",
         "isOnline": false,
-        "state": "CREATED",
+        "state": "ACTIVE",
         "numEntrants": 130,
         "videogame": {
             "id": 1386
@@ -16716,8 +16683,8 @@
         "name": "Ultimate Ladder",
         "slug": "tournament/smash-masterclass-6/event/ultimate-ladder",
         "isOnline": false,
-        "state": "ACTIVE",
-        "numEntrants": 73,
+        "state": "COMPLETED",
+        "numEntrants": 83,
         "videogame": {
             "id": 1386
         },
@@ -44580,7 +44547,7 @@
         "name": "Ultimate Doubles [SONNTAG]",
         "slug": "tournament/dust-13-jeopardy/event/ultimate-doubles-sonntag",
         "isOnline": false,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 10,
         "videogame": {
             "id": 1386
@@ -47431,7 +47398,7 @@
         "name": "TRIPLES",
         "slug": "tournament/big-fishmas-2026/event/triples",
         "isOnline": false,
-        "state": "CREATED",
+        "state": "ACTIVE",
         "numEntrants": 6,
         "videogame": {
             "id": 1386
@@ -47454,7 +47421,7 @@
         "slug": "tournament/big-fishmas-2026/event/ammies",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 0,
+        "numEntrants": 16,
         "videogame": {
             "id": 1386
         },
@@ -49778,7 +49745,7 @@
         "name": "Single Ultimate",
         "slug": "tournament/panic-bouton-monthly-2/event/single-ultimate",
         "isOnline": false,
-        "state": "CREATED",
+        "state": "ACTIVE",
         "numEntrants": 20,
         "videogame": {
             "id": 1386
@@ -49903,7 +49870,11 @@
         "tournament_id": 973439,
         "city": "Vienne",
         "url": "https://smash.gg/tournament/panic-bouton-monthly-2/event/single-ultimate",
-        "streams": null,
+        "streams": [
+            {
+                "streamName": "keep_themixup"
+            }
+        ],
         "timezone": "Europe/Paris",
         "tournament_startAt": 1796572800,
         "tournament_endAt": 1796594400,
@@ -55567,28 +55538,6 @@
         "lat": 52.6310075,
         "lng": 1.2896205
     },
-    "1758146": {
-        "id": 1758146,
-        "name": "Ultimate Singles",
-        "slug": "tournament/start-game-smash-9-amateur/event/ultimate-singles",
-        "isOnline": false,
-        "state": "COMPLETED",
-        "numEntrants": 39,
-        "videogame": {
-            "id": 1386
-        },
-        "startAt": 1795965300,
-        "phaseGroups": [
-            {
-                "id": 3535816,
-                "phase": {
-                    "id": 2459953,
-                    "name": "Bracket"
-                },
-                "progressionsOut": null
-            }
-        ]
-    },
     "1758237": {
         "id": 1758237,
         "name": "Fox Nation Gaming SSBU",
@@ -59094,7 +59043,7 @@
         "name": "SFU Smash Doubles",
         "slug": "tournament/smash-at-sfu-fundraiser-tournament/event/sfu-smash-doubles",
         "isOnline": false,
-        "state": "CREATED",
+        "state": "ACTIVE",
         "numEntrants": 6,
         "videogame": {
             "id": 1386
@@ -59109,35 +59058,7 @@
                 },
                 "progressionsOut": null
             }
-        ],
-        "tournament": "SMASH AT SFU FUNDRAISER TOURNAMENT",
-        "tournament_id": 975888,
-        "city": "Loretto",
-        "url": "https://smash.gg/tournament/smash-at-sfu-fundraiser-tournament/event/sfu-smash-doubles",
-        "streams": null,
-        "timezone": "America/New_York",
-        "tournament_startAt": 1796569200,
-        "tournament_endAt": 1796616000,
-        "tournament_registrationClosesAt": 1796619600,
-        "images": [
-            {
-                "id": "10060449",
-                "url": "https://images.start.gg/images/tournament/975888/image-89bc3577bf80955b9428c465adf98dc3-optimized.png",
-                "type": "banner"
-            },
-            {
-                "id": "10060453",
-                "url": "https://images.start.gg/images/tournament/975888/image-0c29a2b626fdb791521c0c4c12336eb0-optimized.png",
-                "type": "profile"
-            }
-        ],
-        "tournament_multievent": true,
-        "tournament_venueName": null,
-        "tournament_venueAddress": "JFK Student Center, 117 Evergreen Drive, Loretto, PA 15940, USA",
-        "tournament_addrState": "PA",
-        "country_code": "US",
-        "lat": 40.5065721,
-        "lng": -78.6391367
+        ]
     },
     "1757896": {
         "id": 1757896,
@@ -59145,7 +59066,7 @@
         "slug": "tournament/smash-at-sfu-fundraiser-tournament/event/sfu-smash-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 17,
+        "numEntrants": 18,
         "videogame": {
             "id": 1386
         },
@@ -79287,7 +79208,7 @@
         "name": "Ultimate Doubles",
         "slug": "tournament/smash-at-mangafest-2026/event/ultimate-doubles",
         "isOnline": false,
-        "state": "CREATED",
+        "state": "ACTIVE",
         "numEntrants": 28,
         "videogame": {
             "id": 1386
@@ -79582,8 +79503,8 @@
         "name": "Ultimate Singles",
         "slug": "tournament/v-stersl-ss-17/event/ultimate-singles",
         "isOnline": false,
-        "state": "CREATED",
-        "numEntrants": 11,
+        "state": "ACTIVE",
+        "numEntrants": 12,
         "videogame": {
             "id": 1386
         },
@@ -79597,39 +79518,7 @@
                 },
                 "progressionsOut": null
             }
-        ],
-        "tournament": "V\u00c4SterSl\u00e5ss #17",
-        "tournament_id": 977426,
-        "city": "V\u00e4ster\u00e5s",
-        "url": "https://smash.gg/tournament/v-stersl-ss-17/event/ultimate-singles",
-        "streams": [
-            {
-                "streamName": "vasterasfgc"
-            }
-        ],
-        "timezone": "Europe/Stockholm",
-        "tournament_startAt": 1796554800,
-        "tournament_endAt": 1796587200,
-        "tournament_registrationClosesAt": 1796619540,
-        "images": [
-            {
-                "id": "10075652",
-                "url": "https://images.start.gg/images/tournament/977426/image-4bd5066e74bf08e2fe14298847805bf4-optimized.png",
-                "type": "profile"
-            },
-            {
-                "id": "10075660",
-                "url": "https://images.start.gg/images/tournament/977426/image-3779c8b3cc25821e1dcb11aba0d82ca7-optimized.png",
-                "type": "banner"
-            }
-        ],
-        "tournament_multievent": false,
-        "tournament_venueName": null,
-        "tournament_venueAddress": "Tallm\u00e4targatan 3, 721 34 V\u00e4ster\u00e5s, Sweden",
-        "tournament_addrState": "V\u00e4stmanlands l\u00e4n",
-        "country_code": "SE",
-        "lat": 59.6128971,
-        "lng": 16.6042025
+        ]
     },
     "1763215": {
         "id": 1763215,
@@ -97046,28 +96935,6 @@
                 "id": 3547604,
                 "phase": {
                     "id": 2468892,
-                    "name": "Bracket"
-                },
-                "progressionsOut": null
-            }
-        ]
-    },
-    "1765056": {
-        "id": 1765056,
-        "name": "Amateur Zone",
-        "slug": "tournament/amateur-zone-s5-9/event/amateur-zone",
-        "isOnline": true,
-        "state": "COMPLETED",
-        "numEntrants": 21,
-        "videogame": {
-            "id": 1386
-        },
-        "startAt": 1795968000,
-        "phaseGroups": [
-            {
-                "id": 3547596,
-                "phase": {
-                    "id": 2468887,
                     "name": "Bracket"
                 },
                 "progressionsOut": null
@@ -131192,7 +131059,7 @@
         "slug": "tournament/sfl26-smash-friday-league-top-8-finale/event/top-8",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 0,
+        "numEntrants": 8,
         "videogame": {
             "id": 1386
         },
@@ -131238,19 +131105,19 @@
         ],
         "tournament_multievent": true,
         "tournament_venueName": null,
-        "tournament_venueAddress": "St. Veiter Str. 26, 9020 Klagenfurt am W\u00f6rthersee, \u00d6sterreich",
+        "tournament_venueAddress": "Messeplatz 1/Halle 10, 9020 Klagenfurt am W\u00f6rthersee, \u00d6sterreich",
         "tournament_addrState": "K\u00e4rnten",
         "country_code": "AT",
-        "lat": 46.6299259,
-        "lng": 14.3101315
+        "lat": 46.61663069999999,
+        "lng": 14.3030664
     },
     "1767508": {
         "id": 1767508,
-        "name": "Ultimate Singles",
-        "slug": "tournament/sfl26-smash-friday-league-top-8-finale/event/ultimate-singles",
+        "name": "Wapplerbracket",
+        "slug": "tournament/sfl26-smash-friday-league-top-8-finale/event/wapplerbracket",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 0,
+        "numEntrants": 3,
         "videogame": {
             "id": 1386
         },
@@ -131268,7 +131135,7 @@
         "tournament": "[SFL26] Smash Friday League Top 8 Finale",
         "tournament_id": 980457,
         "city": "Klagenfurt am W\u00f6rthersee",
-        "url": "https://smash.gg/tournament/sfl26-smash-friday-league-top-8-finale/event/ultimate-singles",
+        "url": "https://smash.gg/tournament/sfl26-smash-friday-league-top-8-finale/event/wapplerbracket",
         "streams": null,
         "timezone": "Europe/Vienna",
         "tournament_startAt": 1797001200,
@@ -131286,7 +131153,7 @@
                 "type": "banner"
             }
         ],
-        "tournament_multievent": false,
+        "tournament_multievent": true,
         "tournament_venueName": null,
         "tournament_venueAddress": "Messeplatz 1/Halle 10, 9020 Klagenfurt am W\u00f6rthersee, \u00d6sterreich",
         "tournament_addrState": "K\u00e4rnten",
@@ -132298,8 +132165,8 @@
         "name": "Redemption Bracket",
         "slug": "tournament/shieldbreakers-stockholm-weekly-148/event/redemption-bracket",
         "isOnline": false,
-        "state": "CREATED",
-        "numEntrants": 0,
+        "state": "ACTIVE",
+        "numEntrants": 7,
         "videogame": {
             "id": 1386
         },
@@ -141787,7 +141654,7 @@
         "slug": "tournament/comunidad-ssbu-tacnaxygxtq-vol-2-5-bonus/event/squad-strike",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 3,
+        "numEntrants": 11,
         "videogame": {
             "id": 1386
         },
@@ -141826,12 +141693,105 @@
         "slug": "tournament/comunidad-ssbu-tacnaxygxtq-vol-2-5-bonus/event/singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 3,
+        "numEntrants": 16,
         "videogame": {
             "id": 1386
         },
         "startAt": 1796601600,
-        "phaseGroups": [],
+        "phaseGroups": [
+            {
+                "id": 3553808,
+                "phase": {
+                    "id": 2473135,
+                    "name": "RR"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790663
+                    },
+                    {
+                        "id": 14790667
+                    },
+                    {
+                        "id": 14790671
+                    },
+                    {
+                        "id": 14790675
+                    }
+                ]
+            },
+            {
+                "id": 3553809,
+                "phase": {
+                    "id": 2473135,
+                    "name": "RR"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790664
+                    },
+                    {
+                        "id": 14790668
+                    },
+                    {
+                        "id": 14790672
+                    },
+                    {
+                        "id": 14790676
+                    }
+                ]
+            },
+            {
+                "id": 3553810,
+                "phase": {
+                    "id": 2473135,
+                    "name": "RR"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790665
+                    },
+                    {
+                        "id": 14790669
+                    },
+                    {
+                        "id": 14790673
+                    },
+                    {
+                        "id": 14790677
+                    }
+                ]
+            },
+            {
+                "id": 3553811,
+                "phase": {
+                    "id": 2473135,
+                    "name": "RR"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790666
+                    },
+                    {
+                        "id": 14790670
+                    },
+                    {
+                        "id": 14790674
+                    },
+                    {
+                        "id": 14790678
+                    }
+                ]
+            },
+            {
+                "id": 3553812,
+                "phase": {
+                    "id": 2473136,
+                    "name": "DE"
+                },
+                "progressionsOut": null
+            }
+        ],
         "tournament": "Comunidad SSBU TACNAxYGxTQ Vol. 2.5 BONUS",
         "tournament_id": 980671,
         "city": "Tacna",
@@ -143067,7 +143027,7 @@
         "slug": "tournament/avalon-renaissance/event/ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 133,
+        "numEntrants": 256,
         "videogame": {
             "id": 1386
         },
@@ -143121,7 +143081,7 @@
         "slug": "tournament/avalon-renaissance/event/ultimate-3v3-crews",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 7,
+        "numEntrants": 18,
         "videogame": {
             "id": 1386
         },
@@ -143175,7 +143135,7 @@
         "slug": "tournament/avalon-renaissance/event/ultimate-randubs",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 9,
+        "numEntrants": 31,
         "videogame": {
             "id": 1386
         },
@@ -143229,7 +143189,7 @@
         "slug": "tournament/avalon-renaissance/event/ultimate-redemption-ladder",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 63,
+        "numEntrants": 139,
         "videogame": {
             "id": 1386
         },
@@ -155870,7 +155830,11 @@
         "tournament_id": 973439,
         "city": "Vienne",
         "url": "https://smash.gg/tournament/panic-bouton-monthly-2/event/waiting-list-ssbu",
-        "streams": null,
+        "streams": [
+            {
+                "streamName": "keep_themixup"
+            }
+        ],
         "timezone": "Europe/Paris",
         "tournament_startAt": 1796572800,
         "tournament_endAt": 1796594400,
@@ -162674,7 +162638,7 @@
         "slug": "tournament/ludoweeklies-1-1/event/ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 4,
+        "numEntrants": 5,
         "videogame": {
             "id": 1386
         },
@@ -162747,8 +162711,8 @@
                 "type": "profile"
             },
             {
-                "id": "10105913",
-                "url": "https://images.start.gg/images/tournament/981409/image-73d056da7098b3f5c751b16903a6a399-optimized.png",
+                "id": "10106551",
+                "url": "https://images.start.gg/images/tournament/981409/image-53daba8f3059f480ce18a243c9fd8f97-optimized.png",
                 "type": "banner"
             }
         ],
@@ -164094,14 +164058,14 @@
         "tournament_registrationClosesAt": 1797116400,
         "images": [
             {
-                "id": "10105578",
-                "url": "https://images.start.gg/images/tournament/981485/image-d9d934860990ff39ad7fad865bb2a2e9-optimized.jpg",
-                "type": "profile"
-            },
-            {
                 "id": "10105579",
                 "url": "https://images.start.gg/images/tournament/981485/image-011849589173fdeff3cf5b6e29d03af1-optimized.jpg",
                 "type": "banner"
+            },
+            {
+                "id": "10106504",
+                "url": "https://images.start.gg/images/tournament/981485/image-680eb4b10fca24c9c562d112d37d7b52-optimized.jpg",
+                "type": "profile"
             }
         ],
         "tournament_multievent": false,
@@ -166209,7 +166173,7 @@
         "name": "Upper Amateur",
         "slug": "tournament/citadel-3/event/upper-amateur",
         "isOnline": false,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 64,
         "videogame": {
             "id": 1386
@@ -166910,51 +166874,22 @@
         "name": "Amateur Zone",
         "slug": "tournament/amateur-zone-s5-10/event/amateur-zone",
         "isOnline": true,
-        "state": "CREATED",
-        "numEntrants": 19,
+        "state": "ACTIVE",
+        "numEntrants": 17,
         "videogame": {
             "id": 1386
         },
         "startAt": 1796572800,
-        "phaseGroups": [],
-        "tournament": "Amateur Zone S5 #10",
-        "tournament_id": 981550,
-        "city": null,
-        "url": "https://smash.gg/tournament/amateur-zone-s5-10/event/amateur-zone",
-        "streams": [
+        "phaseGroups": [
             {
-                "streamName": "7esencia7"
-            },
-            {
-                "streamName": "ErGalloXD"
-            },
-            {
-                "streamName": "nia7ssb"
+                "id": 3556811,
+                "phase": {
+                    "id": 2475097,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
             }
-        ],
-        "timezone": null,
-        "tournament_startAt": 1796572800,
-        "tournament_endAt": 1796587200,
-        "tournament_registrationClosesAt": 1796569200,
-        "images": [
-            {
-                "id": "10106345",
-                "url": "https://images.start.gg/images/tournament/981550/image-61f191f65bdd1d8e2e68cf7f9294de79-optimized.jpg",
-                "type": "profile"
-            },
-            {
-                "id": "10106346",
-                "url": "https://images.start.gg/images/tournament/981550/image-d597aeb19d940efe19897e55fc1a58e3-optimized.jpg",
-                "type": "banner"
-            }
-        ],
-        "tournament_multievent": false,
-        "tournament_venueName": null,
-        "tournament_venueAddress": null,
-        "tournament_addrState": null,
-        "country_code": null,
-        "lat": null,
-        "lng": null
+        ]
     },
     "1769808": {
         "id": 1769808,
@@ -167274,7 +167209,7 @@
         "slug": "tournament/the-smash-dungeon-9-1/event/smash-ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 1,
+        "numEntrants": 2,
         "videogame": {
             "id": 1386
         },
@@ -167444,5 +167379,863 @@
         "country_code": "US",
         "lat": 35.61102,
         "lng": -82.62791
+    },
+    "1769916": {
+        "id": 1769916,
+        "name": "Super Smash Bros. Ultimate Singles",
+        "slug": "tournament/smash-the-vault-spring-break-special-super-smash-bros-ultimate/event/super-smash-bros-ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1805569200,
+        "phaseGroups": [],
+        "tournament": "Smash the Vault: Spring Break Special (Super Smash Bros. Ultimate)",
+        "tournament_id": 981578,
+        "city": "Arcadia",
+        "url": "https://smash.gg/tournament/smash-the-vault-spring-break-special-super-smash-bros-ultimate/event/super-smash-bros-ultimate-singles",
+        "streams": null,
+        "timezone": "America/New_York",
+        "tournament_startAt": 1805569200,
+        "tournament_endAt": 1805583600,
+        "tournament_registrationClosesAt": 1805568300,
+        "images": [
+            {
+                "id": "10106608",
+                "url": "https://images.start.gg/images/tournament/981578/image-7c6764da8c0766552d39844414f04d6d-optimized.jpg",
+                "type": "profile"
+            },
+            {
+                "id": "10106609",
+                "url": "https://images.start.gg/images/tournament/981578/image-6adc55f8a148ea9cd7a2019854a9818f-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "11 W Magnolia St, Arcadia, FL 34266, USA",
+        "tournament_addrState": "FL",
+        "country_code": "US",
+        "lat": 27.2144365,
+        "lng": -81.8612808
+    },
+    "1769843": {
+        "id": 1769843,
+        "name": "Waiting List (Ultimate Singles)",
+        "slug": "tournament/avalon-renaissance/event/waiting-list-ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1803117600,
+        "phaseGroups": [
+            {
+                "id": 3556872,
+                "phase": {
+                    "id": 2475151,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Avalon: Renaissance",
+        "tournament_id": 971446,
+        "city": "Coventry",
+        "url": "https://smash.gg/tournament/avalon-renaissance/event/waiting-list-ultimate-singles",
+        "streams": [
+            {
+                "streamName": "DAT Team"
+            },
+            {
+                "streamName": "TeamWolfPack"
+            },
+            {
+                "streamName": "Warwick Nintendo Society"
+            },
+            {
+                "streamName": "VGBootCamp"
+            }
+        ],
+        "timezone": "Europe/London",
+        "tournament_startAt": 1803114000,
+        "tournament_endAt": 1803243600,
+        "tournament_registrationClosesAt": 1803207600,
+        "images": [
+            {
+                "id": "10013308",
+                "url": "https://images.start.gg/images/tournament/971446/image-a23ef3be87d12b50db6a130f0aa59421-optimized.jpg",
+                "type": "profile"
+            },
+            {
+                "id": "10013322",
+                "url": "https://images.start.gg/images/tournament/971446/image-45cab1ebb11031cc62c4f457c934f0e0-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "University Rd, Coventry CV4, UK",
+        "tournament_addrState": "England",
+        "country_code": "GB",
+        "lat": 52.3801483,
+        "lng": -1.5588193
+    },
+    "1769830": {
+        "id": 1769830,
+        "name": "Ultimate Singles",
+        "slug": "tournament/sauria-27/event/ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1797445800,
+        "phaseGroups": [
+            {
+                "id": 3556854,
+                "phase": {
+                    "id": 2475134,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Sauria #27",
+        "tournament_id": 981563,
+        "city": "Lyon",
+        "url": "https://smash.gg/tournament/sauria-27/event/ultimate-singles",
+        "streams": [
+            {
+                "streamName": "sauria_ssbu"
+            }
+        ],
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1797445800,
+        "tournament_endAt": 1797461700,
+        "tournament_registrationClosesAt": 1796840100,
+        "images": [
+            {
+                "id": "10106495",
+                "url": "https://images.start.gg/images/tournament/981563/image-d729e90f75f25d6b50f725679e861c86-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10106496",
+                "url": "https://images.start.gg/images/tournament/981563/image-15ac994efb0d3e469eed6692fdbb3081-optimized.png",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "22 Quai Perrache, 69002 Lyon, France",
+        "tournament_addrState": "Auvergne-Rh\u00f4ne-Alpes",
+        "country_code": "FR",
+        "lat": 45.7440584,
+        "lng": 4.8261766
+    },
+    "1769831": {
+        "id": 1769831,
+        "name": "Waiting List",
+        "slug": "tournament/sauria-27/event/waiting-list",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1797445800,
+        "phaseGroups": [
+            {
+                "id": 3556855,
+                "phase": {
+                    "id": 2475135,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Sauria #27",
+        "tournament_id": 981563,
+        "city": "Lyon",
+        "url": "https://smash.gg/tournament/sauria-27/event/waiting-list",
+        "streams": [
+            {
+                "streamName": "sauria_ssbu"
+            }
+        ],
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1797445800,
+        "tournament_endAt": 1797461700,
+        "tournament_registrationClosesAt": 1796840100,
+        "images": [
+            {
+                "id": "10106495",
+                "url": "https://images.start.gg/images/tournament/981563/image-d729e90f75f25d6b50f725679e861c86-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10106496",
+                "url": "https://images.start.gg/images/tournament/981563/image-15ac994efb0d3e469eed6692fdbb3081-optimized.png",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "22 Quai Perrache, 69002 Lyon, France",
+        "tournament_addrState": "Auvergne-Rh\u00f4ne-Alpes",
+        "country_code": "FR",
+        "lat": 45.7440584,
+        "lng": 4.8261766
+    },
+    "1769824": {
+        "id": 1769824,
+        "name": "Ultimate Singles",
+        "slug": "tournament/la-tea-party-52/event/ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1797186600,
+        "phaseGroups": [
+            {
+                "id": 3556847,
+                "phase": {
+                    "id": 2475127,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "La Tea Party #52",
+        "tournament_id": 981560,
+        "city": "Lyon",
+        "url": "https://smash.gg/tournament/la-tea-party-52/event/ultimate-singles",
+        "streams": [
+            {
+                "streamName": "Voltar_11"
+            },
+            {
+                "streamName": "Deerstalker_TV"
+            }
+        ],
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1797186600,
+        "tournament_endAt": 1797202500,
+        "tournament_registrationClosesAt": 1797188100,
+        "images": [
+            {
+                "id": "10106473",
+                "url": "https://images.start.gg/images/tournament/981560/image-a1a0a09da6f59f531a8667fce3a1e7e9-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10106474",
+                "url": "https://images.start.gg/images/tournament/981560/image-d272fcca91e17e92162916f429ceaed6-optimized.png",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "19 Cr Lafayette, 69006 Lyon, France",
+        "tournament_addrState": "Auvergne-Rh\u00f4ne-Alpes",
+        "country_code": "FR",
+        "lat": 45.76377309999999,
+        "lng": 4.8443404
+    },
+    "1769825": {
+        "id": 1769825,
+        "name": "Ultimate Singles - Waiting List",
+        "slug": "tournament/la-tea-party-52/event/ultimate-singles-waiting-list",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1797186600,
+        "phaseGroups": [
+            {
+                "id": 3556848,
+                "phase": {
+                    "id": 2475128,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "La Tea Party #52",
+        "tournament_id": 981560,
+        "city": "Lyon",
+        "url": "https://smash.gg/tournament/la-tea-party-52/event/ultimate-singles-waiting-list",
+        "streams": [
+            {
+                "streamName": "Voltar_11"
+            },
+            {
+                "streamName": "Deerstalker_TV"
+            }
+        ],
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1797186600,
+        "tournament_endAt": 1797202500,
+        "tournament_registrationClosesAt": 1797188100,
+        "images": [
+            {
+                "id": "10106473",
+                "url": "https://images.start.gg/images/tournament/981560/image-a1a0a09da6f59f531a8667fce3a1e7e9-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10106474",
+                "url": "https://images.start.gg/images/tournament/981560/image-d272fcca91e17e92162916f429ceaed6-optimized.png",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "19 Cr Lafayette, 69006 Lyon, France",
+        "tournament_addrState": "Auvergne-Rh\u00f4ne-Alpes",
+        "country_code": "FR",
+        "lat": 45.76377309999999,
+        "lng": 4.8443404
+    },
+    "1769911": {
+        "id": 1769911,
+        "name": "Smash Ultimate Singles",
+        "slug": "tournament/rockford-rumble-regional-rumble-6-auto-qualifier/event/smash-ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1797120000,
+        "phaseGroups": [
+            {
+                "id": 3556952,
+                "phase": {
+                    "id": 2475221,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Rockford Rumble REGIONAL RUMBLE 6 AUTO QUALIFIER",
+        "tournament_id": 981576,
+        "city": "Rockford",
+        "url": "https://smash.gg/tournament/rockford-rumble-regional-rumble-6-auto-qualifier/event/smash-ultimate-singles",
+        "streams": [
+            {
+                "streamName": "NWILSmash"
+            }
+        ],
+        "timezone": "America/Chicago",
+        "tournament_startAt": 1797116400,
+        "tournament_endAt": 1797138060,
+        "tournament_registrationClosesAt": 1800144000,
+        "images": [
+            {
+                "id": "10106606",
+                "url": "https://images.start.gg/images/tournament/981576/image-20b380bf09a87fee2b0c000309eb8b62-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10106607",
+                "url": "https://images.start.gg/images/tournament/981576/image-078b8d6976fbce84d4391e37850518fc-optimized.png",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "118 N Main St, Rockford, IL 61101, USA",
+        "tournament_addrState": "IL",
+        "country_code": "US",
+        "lat": 42.2718552,
+        "lng": -89.0945241
+    },
+    "1769840": {
+        "id": 1769840,
+        "name": "Ultimate Singles",
+        "slug": "tournament/vendredinosaure-7/event/ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1797013800,
+        "phaseGroups": [
+            {
+                "id": 3556867,
+                "phase": {
+                    "id": 2475147,
+                    "name": "Bracket"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790689
+                    },
+                    {
+                        "id": 14790691
+                    }
+                ]
+            },
+            {
+                "id": 3556868,
+                "phase": {
+                    "id": 2475147,
+                    "name": "Bracket"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790690
+                    },
+                    {
+                        "id": 14790692
+                    }
+                ]
+            },
+            {
+                "id": 3556869,
+                "phase": {
+                    "id": 2475148,
+                    "name": "Top 4"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Vendredinosaure #7",
+        "tournament_id": 981570,
+        "city": "Lyon",
+        "url": "https://smash.gg/tournament/vendredinosaure-7/event/ultimate-singles",
+        "streams": [
+            {
+                "streamName": "Sauria_SSBU"
+            }
+        ],
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1797013800,
+        "tournament_endAt": 1797029700,
+        "tournament_registrationClosesAt": 1797012000,
+        "images": [
+            {
+                "id": "10106547",
+                "url": "https://images.start.gg/images/tournament/981570/image-5d7eb55fb6763b986d4783b93498136c-optimized.png",
+                "type": "banner"
+            },
+            {
+                "id": "10106548",
+                "url": "https://images.start.gg/images/tournament/981570/image-0f944a29d0e5f8fea835bd4ace2643cb-optimized.png",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "22 Quai Perrache, 69002 Lyon, France",
+        "tournament_addrState": "Auvergne-Rh\u00f4ne-Alpes",
+        "country_code": "FR",
+        "lat": 45.7440584,
+        "lng": 4.8261766
+    },
+    "1769841": {
+        "id": 1769841,
+        "name": "Waiting List",
+        "slug": "tournament/vendredinosaure-7/event/waiting-list",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798826400,
+        "phaseGroups": [
+            {
+                "id": 3556870,
+                "phase": {
+                    "id": 2475149,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Vendredinosaure #7",
+        "tournament_id": 981570,
+        "city": "Lyon",
+        "url": "https://smash.gg/tournament/vendredinosaure-7/event/waiting-list",
+        "streams": [
+            {
+                "streamName": "Sauria_SSBU"
+            }
+        ],
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1797013800,
+        "tournament_endAt": 1797029700,
+        "tournament_registrationClosesAt": 1797012000,
+        "images": [
+            {
+                "id": "10106547",
+                "url": "https://images.start.gg/images/tournament/981570/image-5d7eb55fb6763b986d4783b93498136c-optimized.png",
+                "type": "banner"
+            },
+            {
+                "id": "10106548",
+                "url": "https://images.start.gg/images/tournament/981570/image-0f944a29d0e5f8fea835bd4ace2643cb-optimized.png",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "22 Quai Perrache, 69002 Lyon, France",
+        "tournament_addrState": "Auvergne-Rh\u00f4ne-Alpes",
+        "country_code": "FR",
+        "lat": 45.7440584,
+        "lng": 4.8261766
+    },
+    "1769835": {
+        "id": 1769835,
+        "name": "Le Peak De Minuit #0",
+        "slug": "tournament/le-peak-de-minuit-2-1/event/le-peak-de-minuit-0",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 1,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1796841000,
+        "phaseGroups": [
+            {
+                "id": 3556861,
+                "phase": {
+                    "id": 2475141,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Le Peak De Minuit 2",
+        "tournament_id": 981567,
+        "city": "Tarbes",
+        "url": "https://smash.gg/tournament/le-peak-de-minuit-2-1/event/le-peak-de-minuit-0",
+        "streams": null,
+        "timezone": "Europe/Paris",
+        "tournament_startAt": 1796841000,
+        "tournament_endAt": 1796853600,
+        "tournament_registrationClosesAt": 1796853600,
+        "images": [
+            {
+                "id": "10106517",
+                "url": "https://images.start.gg/images/tournament/981567/image-27e8b559633ea22c9ceb598a59881942-optimized.png",
+                "type": "banner"
+            },
+            {
+                "id": "10106518",
+                "url": "https://images.start.gg/images/tournament/981567/image-1dfcee90fa2e7838d3c89ad226407fb8-optimized.png",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "Av. des Forges, 65000 Tarbes, France",
+        "tournament_addrState": "Occitanie",
+        "country_code": "FR",
+        "lat": 43.2399444,
+        "lng": 0.0818252
+    },
+    "1769859": {
+        "id": 1769859,
+        "name": "Smash Ultimate Singles",
+        "slug": "tournament/citadel-presents-the-bowsery-44/event/smash-ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 2,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1796774400,
+        "phaseGroups": [
+            {
+                "id": 3556889,
+                "phase": {
+                    "id": 2475168,
+                    "name": "Top 24"
+                },
+                "progressionsOut": null
+            },
+            {
+                "id": 3556890,
+                "phase": {
+                    "id": 2475169,
+                    "name": "Pools"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790702
+                    },
+                    {
+                        "id": 14790706
+                    },
+                    {
+                        "id": 14790710
+                    },
+                    {
+                        "id": 14790714
+                    },
+                    {
+                        "id": 14790718
+                    },
+                    {
+                        "id": 14790722
+                    }
+                ]
+            },
+            {
+                "id": 3556891,
+                "phase": {
+                    "id": 2475169,
+                    "name": "Pools"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790703
+                    },
+                    {
+                        "id": 14790707
+                    },
+                    {
+                        "id": 14790711
+                    },
+                    {
+                        "id": 14790715
+                    },
+                    {
+                        "id": 14790719
+                    },
+                    {
+                        "id": 14790723
+                    }
+                ]
+            },
+            {
+                "id": 3556892,
+                "phase": {
+                    "id": 2475169,
+                    "name": "Pools"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790704
+                    },
+                    {
+                        "id": 14790708
+                    },
+                    {
+                        "id": 14790712
+                    },
+                    {
+                        "id": 14790716
+                    },
+                    {
+                        "id": 14790720
+                    },
+                    {
+                        "id": 14790724
+                    }
+                ]
+            },
+            {
+                "id": 3556893,
+                "phase": {
+                    "id": 2475169,
+                    "name": "Pools"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14790705
+                    },
+                    {
+                        "id": 14790709
+                    },
+                    {
+                        "id": 14790713
+                    },
+                    {
+                        "id": 14790717
+                    },
+                    {
+                        "id": 14790721
+                    },
+                    {
+                        "id": 14790725
+                    }
+                ]
+            }
+        ],
+        "tournament": "Citadel Presents: The Bowsery #44",
+        "tournament_id": 981574,
+        "city": "New York",
+        "url": "https://smash.gg/tournament/citadel-presents-the-bowsery-44/event/smash-ultimate-singles",
+        "streams": [
+            {
+                "streamName": "fawnsdawn"
+            }
+        ],
+        "timezone": "America/New_York",
+        "tournament_startAt": 1796774400,
+        "tournament_endAt": 1796792400,
+        "tournament_registrationClosesAt": 1796774460,
+        "images": [
+            {
+                "id": "10106585",
+                "url": "https://images.start.gg/images/tournament/981574/image-852cea6a93703fcd217bf7bc965cacf4-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10106586",
+                "url": "https://images.start.gg/images/tournament/981574/image-1793788750f6dcd0be1bfcf9caade32b-optimized.png",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "50 Bowery, New York, NY 10013, USA",
+        "tournament_addrState": "NY",
+        "country_code": "US",
+        "lat": 40.7159543,
+        "lng": -73.9967673
+    },
+    "1769834": {
+        "id": 1769834,
+        "name": "Ultimate Singles",
+        "slug": "tournament/bailrigg-bitesized-140-jolly-edition/event/ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 3,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1796666400,
+        "phaseGroups": [
+            {
+                "id": 3556860,
+                "phase": {
+                    "id": 2475140,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Bailrigg Bitesized #140 | Jolly Edition",
+        "tournament_id": 981566,
+        "city": "Bailrigg",
+        "url": "https://smash.gg/tournament/bailrigg-bitesized-140-jolly-edition/event/ultimate-singles",
+        "streams": [
+            {
+                "streamName": "OfficialLUGES"
+            }
+        ],
+        "timezone": "Europe/London",
+        "tournament_startAt": 1796666400,
+        "tournament_endAt": 1796680800,
+        "tournament_registrationClosesAt": 1796670000,
+        "images": [
+            {
+                "id": "10106513",
+                "url": "https://images.start.gg/images/tournament/981566/image-3f7af7b64b516765e8939ec93ad44280-optimized.png",
+                "type": "banner"
+            },
+            {
+                "id": "10106514",
+                "url": "https://images.start.gg/images/tournament/981566/image-5517a1f5e9a3ac1f47f6417af0cf36b6-optimized.png",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "Fylde Lecture Theatres (1 - 3), Bailrigg, Lancaster, UK",
+        "tournament_addrState": "England",
+        "country_code": "GB",
+        "lat": 54.0083012,
+        "lng": -2.7854192
+    },
+    "1769833": {
+        "id": 1769833,
+        "name": "Ultimate Singles",
+        "slug": "tournament/sunday-showdown-1-4/event/ultimate-singles",
+        "isOnline": true,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1796588100,
+        "phaseGroups": [
+            {
+                "id": 3556859,
+                "phase": {
+                    "id": 2475139,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "SUNDAY SHOWDOWN #1",
+        "tournament_id": 981565,
+        "city": null,
+        "url": "https://smash.gg/tournament/sunday-showdown-1-4/event/ultimate-singles",
+        "streams": null,
+        "timezone": null,
+        "tournament_startAt": 1796588100,
+        "tournament_endAt": 1796606100,
+        "tournament_registrationClosesAt": 1796587200,
+        "images": [
+            {
+                "id": "10106510",
+                "url": "https://images.start.gg/images/tournament/981565/image-fe249fd5871518874936ffb999288b8b-optimized.jpg",
+                "type": "profile"
+            },
+            {
+                "id": "10106512",
+                "url": "https://images.start.gg/images/tournament/981565/image-845909fd9ac687f6a03485a1675af3c9-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": null,
+        "tournament_addrState": null,
+        "country_code": null,
+        "lat": null,
+        "lng": null,
+        "region_lock": [
+            "US",
+            "MX",
+            "GT",
+            "AG",
+            "BS",
+            "BB",
+            "BZ",
+            "CA",
+            "CR",
+            "DM",
+            "DO",
+            "SV",
+            "PA",
+            "GD",
+            "HT",
+            "HN",
+            "JM",
+            "NI",
+            "KN",
+            "LC",
+            "VC",
+            "TT"
+        ]
     }
 }
