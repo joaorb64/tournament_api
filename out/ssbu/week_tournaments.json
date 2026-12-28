@@ -41263,7 +41263,7 @@
         "name": "Made Registration: Legacy Edition (100$)",
         "slug": "tournament/missed-registration-legacy-saga/event/made-registration-legacy-edition-100",
         "isOnline": true,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 24,
         "videogame": {
             "id": 1386
@@ -79460,7 +79460,7 @@
         "name": "Ultimate Singles...",
         "slug": "tournament/ludochristmas/event/ultimate-singles",
         "isOnline": false,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 38,
         "videogame": {
             "id": 1386
@@ -79840,6 +79840,14 @@
                 "phase": {
                     "id": 2489712,
                     "name": "Bracket"
+                },
+                "progressionsOut": null
+            },
+            {
+                "id": 3576172,
+                "phase": {
+                    "id": 2489869,
+                    "name": "Redemption"
                 },
                 "progressionsOut": null
             }
@@ -80409,70 +80417,6 @@
                 "phase": {
                     "id": 2486216,
                     "name": "Finals"
-                },
-                "progressionsOut": null
-            }
-        ]
-    },
-    "1778173": {
-        "id": 1778173,
-        "name": "Ganon Singles",
-        "slug": "tournament/ganon-is-s-tier-1/event/ganon-singles",
-        "isOnline": true,
-        "state": "COMPLETED",
-        "numEntrants": 40,
-        "videogame": {
-            "id": 1386
-        },
-        "startAt": 1797822900,
-        "phaseGroups": [
-            {
-                "id": 3570890,
-                "phase": {
-                    "id": 2485967,
-                    "name": "Pools"
-                },
-                "progressionsOut": [
-                    {
-                        "id": 14842445
-                    },
-                    {
-                        "id": 14842447
-                    },
-                    {
-                        "id": 14842449
-                    },
-                    {
-                        "id": 14842451
-                    }
-                ]
-            },
-            {
-                "id": 3571286,
-                "phase": {
-                    "id": 2485967,
-                    "name": "Pools"
-                },
-                "progressionsOut": [
-                    {
-                        "id": 14842446
-                    },
-                    {
-                        "id": 14842448
-                    },
-                    {
-                        "id": 14842450
-                    },
-                    {
-                        "id": 14842452
-                    }
-                ]
-            },
-            {
-                "id": 3570934,
-                "phase": {
-                    "id": 2486009,
-                    "name": "Top 8"
                 },
                 "progressionsOut": null
             }
@@ -84975,7 +84919,7 @@
         "name": "7:30PM - Main Bracket",
         "slug": "tournament/true-fire-tactics-108/event/7-30pm-main-bracket",
         "isOnline": false,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 16,
         "videogame": {
             "id": 1386
@@ -85054,39 +84998,7 @@
                 },
                 "progressionsOut": null
             }
-        ],
-        "tournament": "True Fire Tactics #108",
-        "tournament_id": 985847,
-        "city": "Atlanta",
-        "url": "https://smash.gg/tournament/true-fire-tactics-108/event/10pm-redemption-gulag",
-        "streams": [
-            {
-                "streamName": "TFT_Frank"
-            }
-        ],
-        "timezone": "America/New_York",
-        "tournament_startAt": 1798412400,
-        "tournament_endAt": 1798433700,
-        "tournament_registrationClosesAt": 1798433700,
-        "images": [
-            {
-                "id": "10149707",
-                "url": "https://images.start.gg/images/tournament/985847/image-fd4989dcbcb27598a0fd1f42578ad9bf-optimized.jpg",
-                "type": "banner"
-            },
-            {
-                "id": "10149708",
-                "url": "https://images.start.gg/images/tournament/985847/image-7013a0979b69edc0fdb8fdb753b3d7ad-optimized.png",
-                "type": "profile"
-            }
-        ],
-        "tournament_multievent": true,
-        "tournament_venueName": null,
-        "tournament_venueAddress": "485 Flat Shoals Ave SE, Atlanta, GA 30316, USA",
-        "tournament_addrState": "GA",
-        "country_code": "US",
-        "lat": 33.7407494,
-        "lng": -84.34644929999999
+        ]
     },
     "1778810": {
         "id": 1778810,
@@ -86776,12 +86688,54 @@
         "slug": "tournament/weekly-5-kamisuma-weekly-5/event/singles-tournament",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 0,
+        "numEntrants": 22,
         "videogame": {
             "id": 1386
         },
         "startAt": 1798452000,
-        "phaseGroups": [],
+        "phaseGroups": [
+            {
+                "id": 3572088,
+                "phase": {
+                    "id": 2486975,
+                    "name": "TOP32"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14845008
+                    },
+                    {
+                        "id": 14845009
+                    },
+                    {
+                        "id": 14845010
+                    },
+                    {
+                        "id": 14845011
+                    },
+                    {
+                        "id": 14845012
+                    },
+                    {
+                        "id": 14845013
+                    },
+                    {
+                        "id": 14845014
+                    },
+                    {
+                        "id": 14845015
+                    }
+                ]
+            },
+            {
+                "id": 3572089,
+                "phase": {
+                    "id": 2486976,
+                    "name": "TOP8"
+                },
+                "progressionsOut": null
+            }
+        ],
         "tournament": "\u30ab\u30df\u30b9\u30de Weekly#5/Kamisuma Weekly#5",
         "tournament_id": 985923,
         "city": "\u795e\u6238\u5e02",
@@ -105383,12 +105337,87 @@
         "slug": "tournament/schwarzwald-clash-2-k-kouga-edition/event/main-ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 22,
+        "numEntrants": 24,
         "videogame": {
             "id": 1386
         },
         "startAt": 1802516400,
-        "phaseGroups": [],
+        "phaseGroups": [
+            {
+                "id": 3565905,
+                "phase": {
+                    "id": 2482207,
+                    "name": "Bracket"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14818311
+                    },
+                    {
+                        "id": 14818313
+                    },
+                    {
+                        "id": 14818315
+                    },
+                    {
+                        "id": 14818317
+                    },
+                    {
+                        "id": 14818319
+                    },
+                    {
+                        "id": 14818321
+                    },
+                    {
+                        "id": 14818323
+                    },
+                    {
+                        "id": 14818325
+                    }
+                ]
+            },
+            {
+                "id": 3565906,
+                "phase": {
+                    "id": 2482207,
+                    "name": "Bracket"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14818312
+                    },
+                    {
+                        "id": 14818314
+                    },
+                    {
+                        "id": 14818316
+                    },
+                    {
+                        "id": 14818318
+                    },
+                    {
+                        "id": 14818320
+                    },
+                    {
+                        "id": 14818322
+                    },
+                    {
+                        "id": 14818324
+                    },
+                    {
+                        "id": 14818326
+                    }
+                ]
+            },
+            {
+                "id": 3565907,
+                "phase": {
+                    "id": 2482208,
+                    "name": "Top 16"
+                },
+                "progressionsOut": null
+            }
+        ],
         "tournament": "Schwarzwald Clash #2 K Kouga Edition",
         "tournament_id": 984148,
         "city": "Freiburg im Breisgau",
@@ -105996,7 +106025,7 @@
         "slug": "tournament/frozen-fighters-2-1/event/ultimate-singles",
         "isOnline": true,
         "state": "CREATED",
-        "numEntrants": 17,
+        "numEntrants": 18,
         "videogame": {
             "id": 1386
         },
@@ -108587,7 +108616,7 @@
         "slug": "tournament/battlefield-swoh-69/event/smash-bros-ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 1,
+        "numEntrants": 4,
         "videogame": {
             "id": 1386
         },
@@ -108627,7 +108656,7 @@
                 "type": "banner"
             }
         ],
-        "tournament_multievent": false,
+        "tournament_multievent": true,
         "tournament_venueName": null,
         "tournament_venueAddress": "6 East Ave, Monroe, OH 45050, USA",
         "tournament_addrState": "OH",
@@ -113358,7 +113387,7 @@
         "name": "SINGLES SMASH",
         "slug": "tournament/uwu-galaxy-locoto-enfermo-parte-ii/event/singles-smash",
         "isOnline": true,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 10,
         "videogame": {
             "id": 1386
@@ -113869,7 +113898,7 @@
         "name": "Ultimate Singles",
         "slug": "tournament/copa-super-seria-27-all-bo7/event/ultimate-singles",
         "isOnline": true,
-        "state": "ACTIVE",
+        "state": "COMPLETED",
         "numEntrants": 8,
         "videogame": {
             "id": 1386
@@ -115613,7 +115642,7 @@
         "slug": "tournament/nola-smash-weekly-421/event/ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 0,
+        "numEntrants": 1,
         "videogame": {
             "id": 1386
         },
@@ -115869,7 +115898,7 @@
         "slug": "tournament/octagon-194/event/ultimate-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 1,
+        "numEntrants": 2,
         "videogame": {
             "id": 1386
         },
@@ -116030,5 +116059,266 @@
         "country_code": null,
         "lat": null,
         "lng": null
+    },
+    "1781162": {
+        "id": 1781162,
+        "name": "Smash Ultimate Doubles",
+        "slug": "tournament/fusion-academy-weekly-31/event/smash-ultimate-doubles",
+        "isOnline": true,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798844400,
+        "phaseGroups": [
+            {
+                "id": 3576174,
+                "phase": {
+                    "id": 2489871,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Fusion Academy Weekly #31",
+        "tournament_id": 986995,
+        "city": null,
+        "url": "https://smash.gg/tournament/fusion-academy-weekly-31/event/smash-ultimate-doubles",
+        "streams": null,
+        "timezone": null,
+        "tournament_startAt": 1798844400,
+        "tournament_endAt": 1798862400,
+        "tournament_registrationClosesAt": 1799457900,
+        "images": [
+            {
+                "id": "10162578",
+                "url": "https://images.start.gg/images/tournament/986995/image-c953fe2265d10cb1f50efae8744c12bc-optimized.png",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": null,
+        "tournament_addrState": null,
+        "country_code": null,
+        "lat": null,
+        "lng": null
+    },
+    "1781161": {
+        "id": 1781161,
+        "name": "Smash Ultimate Singles",
+        "slug": "tournament/fusion-academy-weekly-31/event/smash-ultimate-singles",
+        "isOnline": true,
+        "state": "CREATED",
+        "numEntrants": 1,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798849800,
+        "phaseGroups": [
+            {
+                "id": 3576173,
+                "phase": {
+                    "id": 2489870,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Fusion Academy Weekly #31",
+        "tournament_id": 986995,
+        "city": null,
+        "url": "https://smash.gg/tournament/fusion-academy-weekly-31/event/smash-ultimate-singles",
+        "streams": null,
+        "timezone": null,
+        "tournament_startAt": 1798844400,
+        "tournament_endAt": 1798862400,
+        "tournament_registrationClosesAt": 1799457900,
+        "images": [
+            {
+                "id": "10162578",
+                "url": "https://images.start.gg/images/tournament/986995/image-c953fe2265d10cb1f50efae8744c12bc-optimized.png",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": null,
+        "tournament_addrState": null,
+        "country_code": null,
+        "lat": null,
+        "lng": null
+    },
+    "1781152": {
+        "id": 1781152,
+        "name": "Ultimate Singles",
+        "slug": "tournament/epochi-12/event/ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798626540,
+        "phaseGroups": [],
+        "tournament": "EPOCHI #12",
+        "tournament_id": 986989,
+        "city": "\u672d\u5e4c\u5e02",
+        "url": "https://smash.gg/tournament/epochi-12/event/ultimate-singles",
+        "streams": [
+            {
+                "streamName": "\u30dd\u30c1\u30b9\u30de \u914d\u4fe1"
+            }
+        ],
+        "timezone": "Asia/Tokyo",
+        "tournament_startAt": 1798626540,
+        "tournament_endAt": 1801321140,
+        "tournament_registrationClosesAt": 1798621140,
+        "images": [
+            {
+                "id": "10162538",
+                "url": "https://images.start.gg/images/tournament/986989/image-9d9f5ed1a3282f483570c405b67e36da-optimized.jpg",
+                "type": "banner"
+            },
+            {
+                "id": "10162539",
+                "url": "https://images.start.gg/images/tournament/986989/image-23b40bc43c0d6ec70c895562097971cf-optimized.jpg",
+                "type": "profile"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "\u65e5\u672c\u3001\u3012001-0013 \u5317\u6d77\u9053\u672d\u5e4c\u5e02\u5317\u533a\u5317\uff11\uff13\u6761\u897f\uff14\u4e01\u76ee\uff11\u2212\uff12 \u7b2c\u4e00\u5fd7\u6c34\u30d3\u30eb",
+        "tournament_addrState": "\u5317\u6d77\u9053",
+        "country_code": "JP",
+        "lat": 43.0762012,
+        "lng": 141.3476869
+    },
+    "1781158": {
+        "id": 1781158,
+        "name": "Smash Ultimate Singles",
+        "slug": "tournament/dz-fight-club-80/event/smash-ultimate-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798504200,
+        "phaseGroups": [
+            {
+                "id": 3576168,
+                "phase": {
+                    "id": 2489865,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "DZ Fight Club #80",
+        "tournament_id": 986992,
+        "city": "Moore",
+        "url": "https://smash.gg/tournament/dz-fight-club-80/event/smash-ultimate-singles",
+        "streams": null,
+        "timezone": "America/Chicago",
+        "tournament_startAt": 1798504200,
+        "tournament_endAt": 1798516800,
+        "tournament_registrationClosesAt": 1798866000,
+        "images": [
+            {
+                "id": "10162556",
+                "url": "https://images.start.gg/images/tournament/986992/image-09961f92b9109e2ccfa06daaa970ed4d-optimized.jpg",
+                "type": "profile"
+            },
+            {
+                "id": "10162557",
+                "url": "https://images.start.gg/images/tournament/986992/image-189104663e63f628ba97aff3b3343872-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": false,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "625 N Moore Ave, Moore, OK 73160, USA",
+        "tournament_addrState": "OK",
+        "country_code": "US",
+        "lat": 35.3445013,
+        "lng": -97.4957506
+    },
+    "1781163": {
+        "id": 1781163,
+        "name": "Super Smash Bros Ultimate Doubles",
+        "slug": "tournament/battlefield-swoh-69/event/super-smash-bros-ultimate-doubles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798503300,
+        "phaseGroups": [
+            {
+                "id": 3576175,
+                "phase": {
+                    "id": 2489872,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Battlefield SWOH #69",
+        "tournament_id": 986738,
+        "city": "Monroe",
+        "url": "https://smash.gg/tournament/battlefield-swoh-69/event/super-smash-bros-ultimate-doubles",
+        "streams": [
+            {
+                "streamName": "battlefieldswoh"
+            }
+        ],
+        "timezone": "America/New_York",
+        "tournament_startAt": 1798503300,
+        "tournament_endAt": 1798516800,
+        "tournament_registrationClosesAt": 1798503300,
+        "images": [
+            {
+                "id": "10159862",
+                "url": "https://images.start.gg/images/tournament/986738/image-4c3ef87380257048d9f2cd85d7ae8e7e-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10159863",
+                "url": "https://images.start.gg/images/tournament/986738/image-53cb32d718c880c4b68c4a248e5786d0-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "6 East Ave, Monroe, OH 45050, USA",
+        "tournament_addrState": "OH",
+        "country_code": "US",
+        "lat": 39.4437866,
+        "lng": -84.3593444
+    },
+    "1781151": {
+        "id": 1781151,
+        "name": "Amateur",
+        "slug": "tournament/arepoides-series-aura-unleashed/event/amateur",
+        "isOnline": false,
+        "state": "ACTIVE",
+        "numEntrants": 8,
+        "videogame": {
+            "id": 1386
+        },
+        "startAt": 1798414200,
+        "phaseGroups": [
+            {
+                "id": 3576158,
+                "phase": {
+                    "id": 2489856,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ]
     }
 }
