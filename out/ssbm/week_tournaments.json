@@ -22065,28 +22065,6 @@
         "lat": null,
         "lng": null
     },
-    "1780067": {
-        "id": 1780067,
-        "name": "Melee at 1am - Singles",
-        "slug": "tournament/melee-at-1am-131/event/melee-at-1am-singles",
-        "isOnline": true,
-        "state": "COMPLETED",
-        "numEntrants": 8,
-        "videogame": {
-            "id": 1
-        },
-        "startAt": 1798178400,
-        "phaseGroups": [
-            {
-                "id": 3574324,
-                "phase": {
-                    "id": 2488453,
-                    "name": "Bracket"
-                },
-                "progressionsOut": null
-            }
-        ]
-    },
     "1780093": {
         "id": 1780093,
         "name": "Hatchlings",
@@ -28201,7 +28179,7 @@
         "slug": "tournament/the-dragongod-s-den/event/melee-singles",
         "isOnline": false,
         "state": "CREATED",
-        "numEntrants": 4,
+        "numEntrants": 8,
         "videogame": {
             "id": 1
         },
@@ -28211,7 +28189,28 @@
                 "id": 3578101,
                 "phase": {
                     "id": 2491424,
-                    "name": "Bracket"
+                    "name": "Swiss Pools"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14873602
+                    },
+                    {
+                        "id": 14873603
+                    },
+                    {
+                        "id": 14873604
+                    },
+                    {
+                        "id": 14873605
+                    }
+                ]
+            },
+            {
+                "id": 3579578,
+                "phase": {
+                    "id": 2492665,
+                    "name": "Top 4"
                 },
                 "progressionsOut": null
             }
@@ -30245,8 +30244,8 @@
         "name": "Melee at 1am - Singles",
         "slug": "tournament/melee-at-1am-138/event/melee-at-1am-singles",
         "isOnline": true,
-        "state": "CREATED",
-        "numEntrants": 2,
+        "state": "ACTIVE",
+        "numEntrants": 9,
         "videogame": {
             "id": 1
         },
@@ -30384,5 +30383,200 @@
         "country_code": "US",
         "lat": 41.37087229999999,
         "lng": -81.9432521
+    },
+    "1783412": {
+        "id": 1783412,
+        "name": "Melee Singles",
+        "slug": "tournament/smash-club-uw-01-05-2027-ft-crodie-schwab/event/melee-singles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 1,
+        "videogame": {
+            "id": 1
+        },
+        "startAt": 1799202600,
+        "phaseGroups": [
+            {
+                "id": 3579579,
+                "phase": {
+                    "id": 2492666,
+                    "name": "Bracket (Best of 3)"
+                },
+                "progressionsOut": [
+                    {
+                        "id": 14873606
+                    },
+                    {
+                        "id": 14873607
+                    },
+                    {
+                        "id": 14873608
+                    },
+                    {
+                        "id": 14873609
+                    },
+                    {
+                        "id": 14873610
+                    },
+                    {
+                        "id": 14873611
+                    },
+                    {
+                        "id": 14873612
+                    },
+                    {
+                        "id": 14873613
+                    }
+                ]
+            },
+            {
+                "id": 3579580,
+                "phase": {
+                    "id": 2492667,
+                    "name": "Top 8 (Best of 5)"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Smash Club @ UW 01/05/2027: Ft. Crodie Schwab",
+        "tournament_id": 987921,
+        "city": "Seattle",
+        "url": "https://smash.gg/tournament/smash-club-uw-01-05-2027-ft-crodie-schwab/event/melee-singles",
+        "streams": [
+            {
+                "streamName": "uwsmash"
+            }
+        ],
+        "timezone": "America/Los_Angeles",
+        "tournament_startAt": 1799200800,
+        "tournament_endAt": 1799215200,
+        "tournament_registrationClosesAt": 1799202600,
+        "images": [
+            {
+                "id": "10171718",
+                "url": "https://images.start.gg/images/tournament/987921/image-cc03e6e5e895ec161d6c72334a43822b-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10171719",
+                "url": "https://images.start.gg/images/tournament/987921/image-4c2895277b889f08e519ff0edb798182-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "1135 NE Campus Pkwy, Seattle, WA 98105, USA",
+        "tournament_addrState": "WA",
+        "country_code": "US",
+        "lat": 47.6558541,
+        "lng": -122.3158624
+    },
+    "1783413": {
+        "id": 1783413,
+        "name": "Melee Singles Amateur Bracket",
+        "slug": "tournament/smash-club-uw-01-05-2027-ft-crodie-schwab/event/melee-singles-amateur-bracket",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1
+        },
+        "startAt": 1799208000,
+        "phaseGroups": [
+            {
+                "id": 3579581,
+                "phase": {
+                    "id": 2492668,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Smash Club @ UW 01/05/2027: Ft. Crodie Schwab",
+        "tournament_id": 987921,
+        "city": "Seattle",
+        "url": "https://smash.gg/tournament/smash-club-uw-01-05-2027-ft-crodie-schwab/event/melee-singles-amateur-bracket",
+        "streams": [
+            {
+                "streamName": "uwsmash"
+            }
+        ],
+        "timezone": "America/Los_Angeles",
+        "tournament_startAt": 1799200800,
+        "tournament_endAt": 1799215200,
+        "tournament_registrationClosesAt": 1799202600,
+        "images": [
+            {
+                "id": "10171718",
+                "url": "https://images.start.gg/images/tournament/987921/image-cc03e6e5e895ec161d6c72334a43822b-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10171719",
+                "url": "https://images.start.gg/images/tournament/987921/image-4c2895277b889f08e519ff0edb798182-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "1135 NE Campus Pkwy, Seattle, WA 98105, USA",
+        "tournament_addrState": "WA",
+        "country_code": "US",
+        "lat": 47.6558541,
+        "lng": -122.3158624
+    },
+    "1783414": {
+        "id": 1783414,
+        "name": "Melee Doubles",
+        "slug": "tournament/smash-club-uw-01-05-2027-ft-crodie-schwab/event/melee-doubles",
+        "isOnline": false,
+        "state": "CREATED",
+        "numEntrants": 0,
+        "videogame": {
+            "id": 1
+        },
+        "startAt": 1800410400,
+        "phaseGroups": [
+            {
+                "id": 3579582,
+                "phase": {
+                    "id": 2492669,
+                    "name": "Bracket"
+                },
+                "progressionsOut": null
+            }
+        ],
+        "tournament": "Smash Club @ UW 01/05/2027: Ft. Crodie Schwab",
+        "tournament_id": 987921,
+        "city": "Seattle",
+        "url": "https://smash.gg/tournament/smash-club-uw-01-05-2027-ft-crodie-schwab/event/melee-doubles",
+        "streams": [
+            {
+                "streamName": "uwsmash"
+            }
+        ],
+        "timezone": "America/Los_Angeles",
+        "tournament_startAt": 1799200800,
+        "tournament_endAt": 1799215200,
+        "tournament_registrationClosesAt": 1799202600,
+        "images": [
+            {
+                "id": "10171718",
+                "url": "https://images.start.gg/images/tournament/987921/image-cc03e6e5e895ec161d6c72334a43822b-optimized.png",
+                "type": "profile"
+            },
+            {
+                "id": "10171719",
+                "url": "https://images.start.gg/images/tournament/987921/image-4c2895277b889f08e519ff0edb798182-optimized.jpg",
+                "type": "banner"
+            }
+        ],
+        "tournament_multievent": true,
+        "tournament_venueName": null,
+        "tournament_venueAddress": "1135 NE Campus Pkwy, Seattle, WA 98105, USA",
+        "tournament_addrState": "WA",
+        "country_code": "US",
+        "lat": 47.6558541,
+        "lng": -122.3158624
     }
 }
